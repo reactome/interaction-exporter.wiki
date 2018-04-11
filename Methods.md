@@ -56,6 +56,18 @@ Complex1|EWAS2|SimpleEntity1|Physical
 
 Notice that the context for the interaction between EWAS1 and EWAS2 is the subcomplex _Complex2_. We always use the most specific context for an interaction.
 
+The same rule is applied to Polymers:
+```
++ Complex1
+|   + Polymer1
+|   |   - EWAS1
+|   - SimpleEntity1
+```
+
+Context | Interactor A | Interactor B|Type
+---|---|---|---
+Complex1|EWAS1|SimpleEntity1|Physical
+
 Members of entity sets do not interact with each other, as elements in entity sets are interchangeable. Candidates are not taken into account.
 ```
 + Complex1
